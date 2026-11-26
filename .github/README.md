@@ -26,23 +26,19 @@
 - 📦 上传构建产物（保留 7 天）
 
 #### 4. Android Release 构建 (build-android-release)
-- 🔨 构建 Release APK（仅 main 分支）
+- 🔨 按 ABI 构建 Release APK（`--split-per-abi`，仅 `main` 分支）
 - 📦 上传构建产物（保留 30 天）
 
-#### 5. Windows 构建 (build-windows)
-- 🔨 构建 Windows 可执行文件
-- 📦 上传构建产物（保留 30 天）
-
-#### 6. 安全检查 (security)
+#### 5. 安全检查 (security)
 - 🔒 检查过期依赖
 - 🔍 依赖安全性扫描
 
 ## 📋 状态徽章
 
-可以在 README.md 中添加以下徽章显示 CI 状态:
+可以在 `README.md` 中添加以下徽章显示 CI 状态:
 
 ```markdown
-![CI](https://github.com/YOUR_USERNAME/xianren_emby_pro/workflows/CI%2FCD%20Pipeline/badge.svg)
+![CI](https://github.com/1359965050/xremby-android/actions/workflows/ci.yml/badge.svg)
 ```
 
 ## 🛠️ 本地运行 CI 检查
@@ -54,16 +50,13 @@
 dart format .
 
 # 静态分析
-flutter analyze
+flutter analyze --fatal-infos
 
 # 运行测试
 flutter test --coverage
 
 # 构建 Android
 flutter build apk --debug
-
-# 构建 Windows
-flutter build windows --release
 ```
 
 ## 📝 配置文件
@@ -74,13 +67,11 @@ flutter build windows --release
 ## 🔧 自定义配置
 
 ### 修改 Flutter 版本
-编辑 `.github/workflows/ci.yml` 中的 `flutter-version`:
+编辑 `.github/workflows/ci.yml` 顶部的 `FLUTTER_VERSION`:
 
 ```yaml
-- name: 🔧 Setup Flutter
-  uses: subosito/flutter-action@v2
-  with:
-    flutter-version: '3.10.1'  # 修改这里
+env:
+  FLUTTER_VERSION: '3.38.5'  # 修改这里
 ```
 
 ### 添加新的 Job
@@ -101,7 +92,7 @@ your-job-name:
 
 测试覆盖率报告会自动上传到 Codecov。访问以下URL查看：
 ```
-https://codecov.io/gh/YOUR_USERNAME/xianren_emby_pro
+https://codecov.io/gh/1359965050/xremby-android
 ```
 
 ## ⚙️ 缓存
