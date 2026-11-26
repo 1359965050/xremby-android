@@ -1,0 +1,435 @@
+{
+  "@@locale": "en",
+  "appName": "Xianren Player",
+  "@appName": {
+    "description": "Application name"
+  },
+  
+  "home": "Home",
+  "library": "Library",
+  "search": "Search",
+  "settings": "Settings",
+  "profile": "Profile",
+  
+  "login": "Login",
+  "logout": "Logout",
+  "username": "Username",
+  "password": "Password",
+  "serverAddress": "Server Address",
+  "loginButton": "Sign In",
+  "loginSuccess": "Login successful",
+  "loginFailed": "Login failed: {error}",
+  "@loginFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "movies": "Movies",
+  "tvShows": "TV Shows",
+  "music": "Music",
+  "photos": "Photos",
+  "collections": "Collections",
+  "favorites": "Favorites",
+  "recentlyAdded": "Recently Added",
+  "continueWatching": "Continue Watching",
+  
+  "play": "Play",
+  "pause": "Pause",
+  "stop": "Stop",
+  "next": "Next",
+  "previous": "Previous",
+  "seekForward": "Forward",
+  "seekBackward": "Backward",
+  "fullscreen": "Fullscreen",
+  "exitFullscreen": "Exit Fullscreen",
+  "subtitles": "Subtitles",
+  "audioTracks": "Audio Tracks",
+  "quality": "Quality",
+  
+  "loading": "Loading...",
+  "loadingMore": "Loading more...",
+  "noData": "No data",
+  "error": "Error",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "refresh": "Refresh",
+  
+  "networkError": "Network error, please check your connection",
+  "serverError": "Server error, please try again later",
+  "unknownError": "Unknown error",
+  "connectionLost": "Connection lost",
+  "connectionRestored": "Connection restored",
+  
+  "settingsGeneral": "General",
+  "settingsPlayback": "Playback",
+  "settingsAppearance": "Appearance",
+  "settingsLanguage": "Language",
+  "settingsAbout": "About",
+  "settingsCache": "Cache",
+  "clearCache": "Clear Cache",
+  "cacheCleared": "Cache cleared",
+  
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "System",
+  
+  "version": "Version",
+  "buildNumber": "Build",
+  "copyright": "© 2024 Xianren Player",
+  
+  "mediaMatcherTitle": "Media Match",
+  "mediaMatcherSubtitle": "Select the corresponding resource from Emby",
+  "referenceInfo": "Reference",
+  "episodesCount": "{count} Episodes",
+  "@episodesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "remainingMinutes": "{minutes} mins left",
+  "@remainingMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "searchHint": "Search Emby Library...",
+  "filterAll": "All",
+  "filterSeries": "Series",
+  "filterMovies": "Movies",
+  "searching": "Searching...",
+  "noMatchFound": "No matching resources found",
+  "modifySearchKeyword": "Try modifying search keywords",
+  "select": "Select",
+  "matchDetailTitle": "Smart Match Details",
+  "coreMatchBasis": "Core Basis:",
+  "comprehensiveFit": "Match Score",
+  "close": "Close",
+  "selectThis": "Select This",
+  "playNow": "Play Now",
+  "viewDetail": "View Details",
+  "updateFound": "New version v{version} found",
+  "@updateFound": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "currentVersion": "Current version: v{version}",
+  "@currentVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadingProgress": "Downloading: {percent}%",
+  "@downloadingProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadCompleted": "Download completed, preparing installation",
+  "updateNow": "Update Now",
+  "later": "Later",
+  "installFailed": "Failed to start installation: {error}",
+  "@installFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "installManualTip": "Please try to install manually from the system download directory.",
+  "navHome": "Home",
+  "navActivity": "Activity",
+  "navServers": "Servers",
+  "navSettings": "Settings",
+  "typeMovie": "Movie",
+  "typeSeries": "Series",
+  "typeEpisode": "Episode",
+  "typeMusicVideo": "Music Video",
+  "typeVideo": "Video",
+  "timeJustNow": "Just now",
+  "timeMinutesAgo": "{count}m ago",
+  "@timeMinutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeHoursAgo": "{count}h ago",
+  "@timeHoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeDaysAgo": "{count}d ago",
+  "@timeDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeFormatMD": "{month}/{day}",
+  "@timeFormatMD": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "playedEpisodes": "{played} / {total} Eps",
+  "@playedEpisodes": {
+    "placeholders": {
+      "played": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "remainingWithTotal": "{remaining} left · {total}",
+  "@remainingWithTotal": {
+    "placeholders": {
+      "remaining": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "selectPlaybackVersion": "Select Playback Version",
+  "selectSubtitleTrack": "Select Subtitle Track",
+  "noSubtitle": "No Subtitles",
+  "subtitleWithIndex": "Subtitle #{index}",
+  "@subtitleWithIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaDetailInfo": "Media Details",
+  "fileAttributes": "File Attributes",
+  "container": "Container",
+  "totalBitrate": "Total Bitrate",
+  "videoTrackWithIndex": "Video Track #{index}",
+  "@videoTrackWithIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "audioTrackWithIndex": "Audio Track #{index}",
+  "@audioTrackWithIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "codec": "Codec",
+  "resolution": "Resolution",
+  "frameRate": "Frame Rate",
+  "dynamicRange": "Dynamic Range",
+  "pixelFormat": "Pixel Format",
+  "language": "Language",
+  "channels": "Channels",
+  "sampleRate": "Sample Rate",
+  "nowPlaying": "Now Playing",
+  "preparingContent": "Preparing content...",
+  "playbackError": "Playback error",
+  "networkDisconnectedWaiting": "Network disconnected, waiting for reconnection...",
+  "networkSwitchedReloading": "Network switched, reloading ({attempt}/{max})...",
+  "@networkSwitchedReloading": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "connectionInterruptedRetrying": "Connection interrupted, retrying ({attempt}/{max})...",
+  "@connectionInterruptedRetrying": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "loadingTimeoutRetrying": "Loading timed out, reconnecting ({attempt}/{max})...",
+  "@loadingTimeoutRetrying": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "hwDecFallbackMessage": "Hardware decoder compatibility issue detected, switched to compatible mode",
+  "noNextEpisode": "Already on the last episode",
+  "noPreviousEpisode": "Already on the first episode",
+  "backgroundPlayback": "Background Playback",
+  "backgroundPlaybackSubtitle": "Keep media controls in lock screen and notification bar when in background",
+  "alreadyLatest": "Already latest version",
+  "allMirrorsFailed": "All mirrors failed, please check your network and retry",
+  "downloadCanceled": "Download canceled",
+  "settingsData": "Data",
+  "settingsOther": "Other",
+  "settingsDanmu": "Danmu",
+  "settingsLibrary": "Library",
+  "decodingAndRendering": "Decoding & Rendering",
+  "hardwareDecoding": "Hardware Decoding",
+  "hardwareDecoder": "Hardware Decoder",
+  "maxCacheSize": "Max Cache Size",
+  "subtitleEffects": "Subtitle Effects",
+  "assStyleStrategy": "ASS Style Policy",
+  "embeddedFonts": "Embedded Fonts",
+  "embeddedFontsSubtitle": "Read ASS/SSA fonts embedded in MKV files",
+  "subtitleBlending": "Subtitle Blending",
+  "subtitleBlendingSubtitle": "Optimize subtitle rendering for 4K/HDR playback",
+  "extendedFeatures": "Extended Features",
+  "pipTitle": "Picture-in-Picture",
+  "pipSubtitle": "Enable Picture-in-Picture mode on this device",
+  "castTitle": "Cast",
+  "castSubtitle": "Cast video playback to external DLNA devices",
+  "interactionControls": "Interaction Controls",
+  "fastForwardDuration": "Fast Forward Duration",
+  "fastBackwardDuration": "Rewind Duration",
+  "controlsAutoHideTime": "Controls Auto-Hide",
+  "controlsAutoHideTimeTitle": "Controls Auto-Hide Delay",
+  "longPressRate": "Long-Press Speed",
+  "assOverrideFollowOriginal": "Keep Original",
+  "assOverrideAllow": "Allow Override",
+  "assOverrideForce": "Force Override",
+  "done": "Done",
+  "trackAuto": "Auto",
+  "trackDisabled": "Disabled",
+  "fitContain": "Fit",
+  "fitCover": "Fill",
+  "fitFill": "Stretch",
+  "playlistEpisodesTitle": "Episodes",
+  "playlistItemCount": "{count} items",
+  "@playlistItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "episodeNumberLabel": "Episode {number}",
+  "@episodeNumberLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "recordHistoryTab": "History",
+  "loadFailed": "Failed to load",
+  "noRecords": "No records",
+  "noPlayHistory": "No playback history",
+  "noFavoritesContent": "No favorites yet",
+  "longPressSpeedPlaying": "{rate}x Speed",
+  "@longPressSpeedPlaying": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "searchMoviesAndShowsHint": "Search movies, shows...",
+  "noSearchResults": "No matching results",
+  "noSearchHistory": "No search history",
+  "recentSearches": "Recent Searches",
+  "clear": "Clear",
+  "loadLocalSubtitle": "Load Local Subtitle (.ass/.srt/.vtt)",
+  "embyExternalSubtitles": "Remote Subtitles",
+  "externalSubtitleTag": "External",
+  "subtitleLoaded": "Subtitle loaded: {name}",
+  "@subtitleLoaded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "subtitleLoadFailed": "Failed to load subtitle",
+  "unsupportedSubtitleFormat": "Unsupported subtitle format (.ass / .srt / .vtt)",
+  "statsForNerds": "Stats for Nerds",
+  "statsResolution": "Resolution",
+  "statsVideoCodec": "Video Codec",
+  "statsAudioCodec": "Audio Codec",
+  "statsHwDec": "HW Decoder",
+  "statsFps": "FPS",
+  "statsBuffer": "Buffer",
+  "statsNetworkSpeed": "Speed",
+  "statsDroppedFrames": "Dropped",
+  "statsSwDec": "Software",
+  "screenLockedHint": "Screen locked, tap the lock icon to unlock",
+  "ratio16x9": "16:9",
+  "ratioOriginal": "Original",
+  "updateMirrorSettingTitle": "Update Mirror",
+  "updateMirrorAuto": "Auto (Fallback)",
+  "updateMirrorDirect": "GitHub Direct",
+  "updateMirrorDownloading": "Downloading via {mirror} ({attempt}/{total})...",
+  "@updateMirrorDownloading": {
+    "placeholders": {
+      "mirror": {
+        "type": "String"
+      },
+      "attempt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "updateOpenReleasePage": "Open Release Page",
+  "updateCancelDownload": "Cancel Download",
+  "updateCheckSourceLabel": "Source: {source}",
+  "@updateCheckSourceLabel": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "updateSelectMirrorTitle": "Select Update Mirror",
+  "aboutTitle": "About",
+  "aboutDeveloper": "Developer",
+  "aboutExportLog": "Export Logs",
+  "aboutCheckUpdate": "Check for Updates"
+}

@@ -1,0 +1,435 @@
+{
+  "@@locale": "zh",
+  "appName": "仙人播放器",
+  "@appName": {
+    "description": "应用名称"
+  },
+  
+  "home": "首页",
+  "library": "媒体库",
+  "search": "搜索",
+  "settings": "设置",
+  "profile": "个人中心",
+  
+  "login": "登录",
+  "logout": "退出登录",
+  "username": "用户名",
+  "password": "密码",
+  "serverAddress": "服务器地址",
+  "loginButton": "登 录",
+  "loginSuccess": "登录成功",
+  "loginFailed": "登录失败：{error}",
+  "@loginFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "movies": "电影",
+  "tvShows": "电视剧",
+  "music": "音乐",
+  "photos": "照片",
+  "collections": "合集",
+  "favorites": "收藏",
+  "recentlyAdded": "最近添加",
+  "continueWatching": "继续观看",
+  
+  "play": "播放",
+  "pause": "暂停",
+  "stop": "停止",
+  "next": "下一个",
+  "previous": "上一个",
+  "seekForward": "快进",
+  "seekBackward": "快退",
+  "fullscreen": "全屏",
+  "exitFullscreen": "退出全屏",
+  "subtitles": "字幕",
+  "audioTracks": "音轨",
+  "quality": "画质",
+  
+  "loading": "加载中...",
+  "loadingMore": "加载更多...",
+  "noData": "暂无数据",
+  "error": "错误",
+  "retry": "重试",
+  "cancel": "取消",
+  "confirm": "确认",
+  "save": "保存",
+  "delete": "删除",
+  "edit": "编辑",
+  "refresh": "刷新",
+  
+  "networkError": "网络错误，请检查网络连接",
+  "serverError": "服务器错误，请稍后重试",
+  "unknownError": "未知错误",
+  "connectionLost": "网络连接已断开",
+  "connectionRestored": "网络连接已恢复",
+  
+  "settingsGeneral": "通用",
+  "settingsPlayback": "播放",
+  "settingsAppearance": "外观",
+  "settingsLanguage": "语言",
+  "settingsAbout": "关于",
+  "settingsCache": "缓存",
+  "clearCache": "清除缓存",
+  "cacheCleared": "缓存已清除",
+  
+  "themeLight": "浅色模式",
+  "themeDark": "深色模式",
+  "themeSystem": "跟随系统",
+  
+  "version": "版本",
+  "buildNumber": "构建号",
+  "copyright": "© 2024 仙人播放器",
+  
+  "mediaMatcherTitle": "资源匹配",
+  "mediaMatcherSubtitle": "从 Emby 媒体库中选择对应的资源",
+  "referenceInfo": "参考信息",
+  "episodesCount": "{count} 话",
+  "@episodesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "remainingMinutes": "还剩 {minutes} 分钟",
+  "@remainingMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "searchHint": "搜索 Emby 媒体库...",
+  "filterAll": "全部",
+  "filterSeries": "剧集",
+  "filterMovies": "电影",
+  "searching": "正在搜索...",
+  "noMatchFound": "未找到匹配资源",
+  "modifySearchKeyword": "请尝试修改搜索关键词",
+  "select": "选择",
+  "matchDetailTitle": "智能模型计算详情",
+  "coreMatchBasis": "核心匹配依据:",
+  "comprehensiveFit": "综合契合度",
+  "close": "关闭",
+  "selectThis": "选择此项",
+  "playNow": "立即播放",
+  "viewDetail": "查看详情",
+  "updateFound": "发现新版本 {version}",
+  "@updateFound": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "currentVersion": "当前版本: {version}",
+  "@currentVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadingProgress": "正在下载: {percent}%",
+  "@downloadingProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadCompleted": "下载完成，准备启动安装",
+  "updateNow": "立即更新",
+  "later": "稍后",
+  "installFailed": "启动安装失败: {error}",
+  "@installFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "installManualTip": "请尝试在系统下载目录中手动安装。",
+  "navHome": "首页",
+  "navActivity": "记录",
+  "navServers": "服务器",
+  "navSettings": "设置",
+  "typeMovie": "电影",
+  "typeSeries": "剧集",
+  "typeEpisode": "单集",
+  "typeMusicVideo": "音乐视频",
+  "typeVideo": "视频",
+  "timeJustNow": "刚刚",
+  "timeMinutesAgo": "{count} 分钟前",
+  "@timeMinutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeHoursAgo": "{count} 小时前",
+  "@timeHoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeDaysAgo": "{count} 天前",
+  "@timeDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeFormatMD": "{month}月{day}日",
+  "@timeFormatMD": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "playedEpisodes": "{played} / {total} 集",
+  "@playedEpisodes": {
+    "placeholders": {
+      "played": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "remainingWithTotal": "剩余 {remaining} · {total}",
+  "@remainingWithTotal": {
+    "placeholders": {
+      "remaining": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "selectPlaybackVersion": "选择播放版本",
+  "selectSubtitleTrack": "选择字幕轨道",
+  "noSubtitle": "不显示字幕",
+  "subtitleWithIndex": "字幕 #{index}",
+  "@subtitleWithIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaDetailInfo": "媒体详细信息",
+  "fileAttributes": "文件属性",
+  "container": "容器",
+  "totalBitrate": "总码率",
+  "videoTrackWithIndex": "视频轨道 #{index}",
+  "@videoTrackWithIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "audioTrackWithIndex": "音频轨道 #{index}",
+  "@audioTrackWithIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "codec": "编码",
+  "resolution": "分辨率",
+  "frameRate": "帧率",
+  "dynamicRange": "动态范围",
+  "pixelFormat": "像素格式",
+  "language": "语言",
+  "channels": "频道",
+  "sampleRate": "采样率",
+  "nowPlaying": "正在播放",
+  "preparingContent": "正在准备内容...",
+  "playbackError": "播放出错",
+  "networkDisconnectedWaiting": "网络已断开，等待重新连接...",
+  "networkSwitchedReloading": "网络已切换，正在重新加载 ({attempt}/{max})...",
+  "@networkSwitchedReloading": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "connectionInterruptedRetrying": "连接中断，正在重试 ({attempt}/{max})...",
+  "@connectionInterruptedRetrying": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "loadingTimeoutRetrying": "加载超时，正在重新连接 ({attempt}/{max})...",
+  "@loadingTimeoutRetrying": {
+    "placeholders": {
+      "attempt": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "hwDecFallbackMessage": "检测到硬解兼容性问题，已自动切换为兼容模式",
+  "noNextEpisode": "已经是最后一集了",
+  "noPreviousEpisode": "已经是第一集了",
+  "backgroundPlayback": "后台播放",
+  "backgroundPlaybackSubtitle": "切入后台时保留系统媒体中心与锁屏控制",
+  "alreadyLatest": "当前已是最新版本",
+  "allMirrorsFailed": "所有下载镜像均不可用，请检查网络后重试",
+  "downloadCanceled": "下载已被取消",
+  "settingsData": "数据",
+  "settingsOther": "其它",
+  "settingsDanmu": "弹幕",
+  "settingsLibrary": "媒体库",
+  "decodingAndRendering": "解码与渲染",
+  "hardwareDecoding": "硬件解码",
+  "hardwareDecoder": "硬件解码器",
+  "maxCacheSize": "最大缓存大小",
+  "subtitleEffects": "字幕效果",
+  "assStyleStrategy": "特效样式策略",
+  "embeddedFonts": "内嵌字体",
+  "embeddedFontsSubtitle": "读取 MKV 内封装的特效字体文件",
+  "subtitleBlending": "字幕渲染合成",
+  "subtitleBlendingSubtitle": "优化 4K/HDR 场景下的辅助渲染",
+  "extendedFeatures": "扩展功能",
+  "pipTitle": "画中画",
+  "pipSubtitle": "在该设备上开启画中画功能",
+  "castTitle": "投屏",
+  "castSubtitle": "支持将视频投射至外部 DLNA 设备",
+  "interactionControls": "交互控制",
+  "fastForwardDuration": "快进时长",
+  "fastBackwardDuration": "快退时长",
+  "controlsAutoHideTime": "控制栏隐藏时间",
+  "controlsAutoHideTimeTitle": "控制栏自隐藏时间",
+  "longPressRate": "长按倍速",
+  "assOverrideFollowOriginal": "跟随原版",
+  "assOverrideAllow": "允许覆盖",
+  "assOverrideForce": "强制覆盖",
+  "done": "完成",
+  "trackAuto": "自动",
+  "trackDisabled": "禁用",
+  "fitContain": "适应",
+  "fitCover": "填充",
+  "fitFill": "拉伸",
+  "playlistEpisodesTitle": "选集",
+  "playlistItemCount": "{count} 个项目",
+  "@playlistItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "episodeNumberLabel": "第 {number} 集",
+  "@episodeNumberLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "recordHistoryTab": "记录",
+  "loadFailed": "加载失败",
+  "noRecords": "暂无记录",
+  "noPlayHistory": "暂无播放记录",
+  "noFavoritesContent": "暂无收藏内容",
+  "longPressSpeedPlaying": "{rate}x 快速播放中",
+  "@longPressSpeedPlaying": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "searchMoviesAndShowsHint": "搜索影片、剧集...",
+  "noSearchResults": "未找到相关内容",
+  "noSearchHistory": "暂无搜索历史",
+  "recentSearches": "最近搜索",
+  "clear": "清空",
+  "loadLocalSubtitle": "加载本地字幕 (.ass/.srt/.vtt)",
+  "embyExternalSubtitles": "服务端外挂字幕",
+  "externalSubtitleTag": "外挂",
+  "subtitleLoaded": "已加载字幕: {name}",
+  "@subtitleLoaded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "subtitleLoadFailed": "外挂字幕加载失败",
+  "unsupportedSubtitleFormat": "不支持的字幕格式（仅支持 .ass / .srt / .vtt）",
+  "statsForNerds": "实时播放信息",
+  "statsResolution": "分辨率",
+  "statsVideoCodec": "视频编码",
+  "statsAudioCodec": "音频编码",
+  "statsHwDec": "解码方式",
+  "statsFps": "帧率",
+  "statsBuffer": "缓冲时长",
+  "statsNetworkSpeed": "实时网速",
+  "statsDroppedFrames": "丢帧数",
+  "statsSwDec": "软解",
+  "screenLockedHint": "屏幕已锁定，点击锁图标解锁",
+  "ratio16x9": "16:9",
+  "ratioOriginal": "原始比例",
+  "updateMirrorSettingTitle": "更新镜像源",
+  "updateMirrorAuto": "自动（智能回退）",
+  "updateMirrorDirect": "GitHub 官方直连",
+  "updateMirrorDownloading": "正在通过 {mirror} 下载 ({attempt}/{total})...",
+  "@updateMirrorDownloading": {
+    "placeholders": {
+      "mirror": {
+        "type": "String"
+      },
+      "attempt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "updateOpenReleasePage": "前往发布页",
+  "updateCancelDownload": "取消下载",
+  "updateCheckSourceLabel": "更新源: {source}",
+  "@updateCheckSourceLabel": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "updateSelectMirrorTitle": "选择更新镜像源",
+  "aboutTitle": "关于",
+  "aboutDeveloper": "开发者",
+  "aboutExportLog": "导出日志",
+  "aboutCheckUpdate": "检查更新"
+}
