@@ -1,0 +1,90 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/docs/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Android build files
+.gradle/
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/captures/
+/android/local.properties
+/android/.externalNativeBuild
+/android/.cxx
+/android/key.properties
+
+# iOS/XCode related
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Windows build files
+/windows/flutter/ephemeral/
+
+# macOS build files
+/macos/Flutter/ephemeral/
+
+# Linux build files
+/linux/flutter/ephemeral/
+
+# Web build files
+/web/
+
+# Coverage
+coverage/
+
+# Test output artifacts (must redirect to logs/test/)
+/logs/
+/all_tests_output*.txt
+/current_test_output*.txt
+/test_output*.txt
+/test_results.txt
+
+# Local runtime crash/debug & proxy certificates
+.sentry-native/
+scripts/android/*.0
+scripts/android/*.crt
+
+# Exceptions to above rules.
+!/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages

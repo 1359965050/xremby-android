@@ -1,0 +1,62 @@
+{
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/*.code-search": true,
+    "**/build": true,
+    "**/.dart_tool": true,
+    "**/.gradle": true,
+    "**/android/app/build": true,
+    "**/ios/Pods": true
+  },
+  // Dart 和 Flutter 设置
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.rulers": [80],
+    "editor.selectionHighlight": false,
+    "editor.suggestSelection": "first",
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off"
+  },
+  // 代码检查提示
+  "dart.lineLength": 80,
+  "dart.showTodos": true,
+  // 文件关联提示
+  "files.associations": {
+    "**/lib/modules/**/*.dart": "dart",
+    "**/lib/shared/**/*.dart": "dart",
+    "**/lib/features/**/*.dart": "dart"
+  },
+  // 自定义标签提示
+  "todo-tree.general.tags": [
+    "TODO",
+    "FIXME",
+    "BUG",
+    "HACK",
+    "XXX",
+    "[ ]",
+    "[x]"
+  ],
+  "todo-tree.highlights.customHighlight": {
+    "TODO": {
+      "icon": "check",
+      "type": "text",
+      "foreground": "#FFD700"
+    },
+    "FIXME": {
+      "icon": "alert",
+      "type": "text",
+      "foreground": "#FF6B6B"
+    }
+  },
+  "git.ignoreLimitWarning": true
+}

@@ -1,0 +1,181 @@
+# Flutter 代码分析配置
+# 
+# 此文件配置静态代码分析器，用于检查错误、警告和代码风格问题
+# 文档：https://dart.dev/guides/language/analysis-options
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  # 排除生成的文件
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/generated/**"
+    - "integration_test/**"
+  
+  # 错误严重级别配置
+  errors:
+    # 将某些警告提升为错误（强制修复）
+    unused_import: error
+    unused_local_variable: error
+    dead_code: error
+    missing_required_param: error
+    missing_return: error
+    use_build_context_synchronously: error
+    unawaited_futures: error
+    discarded_futures: error
+    always_use_package_imports: error
+    
+    # 将某些错误降级为警告
+    todo: ignore  # TODO 注释不报错
+    
+  # 强类型模式
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    # ==================== 代码风格 ====================
+    
+    # 常量优化
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_const_literals_to_create_immutables
+    - prefer_const_constructors_in_immutables
+    
+    # 变量声明
+    - prefer_final_fields
+    - prefer_final_locals
+    - prefer_final_in_for_each
+    
+    # 命名规范
+    - camel_case_types
+    - library_names
+    - file_names
+    - non_constant_identifier_names
+    - constant_identifier_names
+    
+    # 字符串
+    - prefer_single_quotes
+    - prefer_adjacent_string_concatenation
+    - prefer_interpolation_to_compose_strings
+    - unnecessary_string_interpolations
+    - unnecessary_string_escapes
+    
+    # 代码组织
+    - sort_constructors_first
+    - sort_unnamed_constructors_first
+    - directives_ordering
+    - library_prefixes
+    
+    # ==================== 错误预防 ====================
+    
+    # 打印和调试
+    - avoid_print  # 禁止使用 print，应使用 logger
+    
+    # 空值安全
+    - avoid_returning_null_for_void
+    - avoid_null_checks_in_equality_operators
+    - null_closures
+    - prefer_void_to_null
+    - unnecessary_null_in_if_null_operators
+    - unnecessary_nullable_for_final_variable_declarations
+    
+    # 资源管理
+    - cancel_subscriptions  # 确保取消订阅
+    - close_sinks  # 确保关闭 Stream
+    - avoid_slow_async_io
+    
+    # 逻辑错误
+    - no_logic_in_create_state
+    - test_types_in_equals
+    - throw_in_finally
+    - unnecessary_statements
+    - use_build_context_synchronously  # 异步操作后使用 context 的警告
+    - valid_regexps
+    
+    # 类型检查（注释掉过于严格的规则）
+    # - always_specify_types  # 始终指定类型（太严格，已禁用）
+    - avoid_types_on_closure_parameters
+    - type_init_formals
+
+    
+    # ==================== 性能优化 ====================
+    
+    # 集合操作
+    - prefer_foreach
+    - prefer_for_elements_to_map_fromIterable
+    - prefer_if_elements_to_conditional_expressions
+    - prefer_is_empty
+    - prefer_is_not_empty
+    - prefer_is_not_operator
+    - prefer_iterable_whereType
+    
+    # 函数优化
+    - unnecessary_lambdas
+    - unnecessary_parenthesis
+    - use_function_type_syntax_for_parameters
+    
+    # 构造函数
+    - prefer_constructors_over_static_methods
+    - unnecessary_constructor_name
+    
+    # ==================== 可读性 ====================
+    
+    # Widget 相关
+    - avoid_unnecessary_containers
+    - sized_box_for_whitespace
+    - use_key_in_widget_constructors
+    - use_full_hex_values_for_flutter_colors
+    - use_colored_box
+    - use_decorated_box
+    
+    # 代码简化
+    - avoid_redundant_argument_values
+    - prefer_expression_function_bodies  # 单行函数使用箭头语法
+    - prefer_if_null_operators
+    - prefer_null_aware_operators
+    - unnecessary_await_in_return
+    - unnecessary_brace_in_string_interps
+    - unnecessary_getters_setters
+    - unnecessary_new
+    - unnecessary_this
+    - unnecessary_overrides
+    
+    # 注释和文档（注释掉过于严格的规则）
+    # - package_api_docs  # 公共 API 需要文档注释（太严格，已禁用）
+    # - public_member_api_docs  # 公共成员需要文档注释（太严格，已禁用）
+
+    
+    # 访问控制
+    - library_private_types_in_public_api
+    - avoid_private_typedef_functions
+    
+    # ==================== 安全性 ====================
+    
+    # 平台相关
+    - avoid_web_libraries_in_flutter
+    - no_default_cases  # switch 语句应处理所有情况
+    
+    # 相等性检查
+    - hash_and_equals  # 重写 == 必须同时重写 hashCode
+    - avoid_equals_and_hash_code_on_mutable_classes
+    
+    # ==================== 其他最佳实践 ====================
+    
+    - always_use_package_imports  # 使用 package: 导入
+    - avoid_relative_lib_imports
+    - depend_on_referenced_packages
+    - secure_pubspec_urls
+    - use_super_parameters  # Dart 2.17+ 构造函数参数优化
+
+# 排除某些规则（根据项目需求调整）
+# linter:
+#   rules:
+#     # 如果项目中大量使用 print 用于调试，可以暂时禁用
+#     avoid_print: false
+#     
+#     # 如果觉得强制文档注释太严格
+#     public_member_api_docs: false

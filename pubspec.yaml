@@ -1,0 +1,159 @@
+name: xremby
+description: xremby - 一个功能强大的 Emby 客户端应用
+publish_to: 'none'
+version: 1.3.5
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # 核心依赖
+  get_it: ^7.7.0
+  rxdart: ^0.28.0
+  shared_preferences: ^2.5.3
+  logging: ^1.2.0
+  flutter_secure_storage: ^9.0.0  # 安全存储敏感信息
+  
+  # 数据库 (Drift/SQLite)
+  drift: ^2.20.0
+  sqlite3_flutter_libs: ^0.5.24
+  sqlite3: ^2.4.0
+  
+  sentry_flutter: ^8.0.0
+  logger: ^2.0.2  # 增强日志功能
+  
+  # 网络和HTTP
+
+  dio: ^5.5.0
+  cached_network_image: ^3.4.1
+
+  
+  # 媒体播放
+  media_kit: ^1.2.6
+  media_kit_video: ^1.3.1
+  media_kit_libs_video: ^1.0.7
+  audio_session: ^0.1.25  # 保持此版本，just_audio 依赖它
+  
+  # UI组件
+  fluttertoast: ^8.2.8
+  modal_bottom_sheet: ^3.0.0-pre
+  flutter_cache_manager: ^3.4.1
+  visibility_detector: ^0.4.0+2  # [新增] 可视区域检测，用于懒加载
+  
+  # 设备相关
+  device_info_plus: ^11.5.0
+  package_info_plus: ^8.3.1
+  path: ^1.9.0  # [新增] 路径操作工具
+  path_provider: ^2.1.3
+  permission_handler: ^11.3.1
+  flutter_displaymode: ^0.6.0
+  wakelock_plus: ^1.3.3
+  file_picker: ^8.1.2
+  
+  # 音频播放
+  just_audio: ^0.9.38
+  audio_service: ^0.18.13
+  
+  # 投屏相关
+  dlna_dart: ^0.1.0
+  
+  
+  # 其他
+  equatable: ^2.0.8
+  intl: ^0.20.2
+  
+  # 状态管理
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  bloc_concurrency: ^0.2.2
+  provider: ^6.1.2
+  
+  # 工具库
+  collection: ^1.18.0
+  crypto: ^3.0.5
+  meta: ^1.15.0
+  uri_parser: ^3.0.1
+  uuid: ^4.5.1
+  url_launcher: ^6.3.1
+  open_filex: ^4.5.0
+  
+
+  
+  # JSON 序列化
+  json_annotation: ^4.9.0
+
+  encrypt: ^5.0.3
+  pointycastle: ^3.9.1
+  connectivity_plus: ^7.0.0
+  ns_danmaku: ^0.0.1
+  dio_http2_adapter: ^2.6.0
+  screen_brightness: ^2.1.7
+  flutter_volume_controller: ^1.3.4
+  lucide_icons: ^0.257.0
+  animations: ^2.1.2
+  
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+#  integration_test:  # [新增] 集成测试
+#    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+  json_serializable: ^6.8.0
+  flutter_launcher_icons: ^0.13.1
+  
+  # Drift 生成器
+  drift_dev: ^2.20.0
+
+
+  
+  # 测试工具
+  mockito: ^5.4.4
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+  golden_toolkit: ^0.15.0
+  test: ^1.25.8
+  
+  connectivity_plus_platform_interface: any
+flutter:
+  generate: true
+  uses-material-design: true
+  
+  assets:
+    - assets/icon.png
+    - assets/images/
+    - assets/fonts/
+
+  fonts:
+    - family: 8SXCSOPH
+      fonts:
+        - asset: assets/fonts/8SXCSOPH.ttf
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/icon.png"
+  
+
