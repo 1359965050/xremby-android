@@ -26,8 +26,12 @@ extension StructuralIntegrityExtension on WidgetTester {
     );
 
     for (final box in sizedBoxes) {
-      if (box.width != null) _expectMultipleOf8(box.width!, 'SizedBox width', box);
-      if (box.height != null) _expectMultipleOf8(box.height!, 'SizedBox height', box);
+      if (box.width != null) {
+        _expectMultipleOf8(box.width!, 'SizedBox width', box);
+      }
+      if (box.height != null) {
+        _expectMultipleOf8(box.height!, 'SizedBox height', box);
+      }
     }
   }
 

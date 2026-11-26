@@ -136,7 +136,9 @@ class _PosterCardState extends State<PosterCard> {
                                     child: Builder(
                                       builder: (context) {
                                         final count = widget.item.recursiveItemCount ?? widget.item.childCount;
-                                        if (count == null || count <= 0) return const SizedBox.shrink();
+                                        if (count == null || count <= 0) {
+                                          return const SizedBox.shrink();
+                                        }
                                         return _buildLabel(
                                           icon: Icons.tv_rounded,
                                           iconColor: Colors.lightBlue,
@@ -379,7 +381,9 @@ class _PosterCardState extends State<PosterCard> {
       } else if (widget.item.seriesPrimaryImageTag != null) {
         finalTag = widget.item.seriesPrimaryImageTag;
         finalType = 'Primary';
-        if (widget.item.seriesId != null) targetItemId = widget.item.seriesId!;
+        if (widget.item.seriesId != null) {
+          targetItemId = widget.item.seriesId!;
+        }
       } else if (widget.item.primaryImageTag != null) {
         finalTag = widget.item.primaryImageTag;
         finalType = 'Primary';
@@ -409,7 +413,9 @@ class _PosterCardState extends State<PosterCard> {
           if (widget.item.seriesPrimaryImageTag != null) {
             finalTag = widget.item.seriesPrimaryImageTag;
             finalType = 'Primary';
-            if (widget.item.seriesId != null) targetItemId = widget.item.seriesId!;
+            if (widget.item.seriesId != null) {
+              targetItemId = widget.item.seriesId!;
+            }
           } else if (widget.item.primaryImageTag != null) {
             finalTag = widget.item.primaryImageTag;
             finalType = 'Primary';
@@ -422,7 +428,9 @@ class _PosterCardState extends State<PosterCard> {
           finalTag = widget.item.primaryImageTag;
         } else if (widget.item.seriesPrimaryImageTag != null) {
           finalTag = widget.item.seriesPrimaryImageTag;
-          if (widget.item.seriesId != null) targetItemId = widget.item.seriesId!;
+          if (widget.item.seriesId != null) {
+            targetItemId = widget.item.seriesId!;
+          }
         }
       }
     }

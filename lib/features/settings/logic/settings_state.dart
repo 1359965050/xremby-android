@@ -134,22 +134,26 @@ class SettingsState extends Equatable {
   }) {
     // 构造合并后的新 boolSettings
     final updatedBoolSettings = Map<String, bool>.from(boolSettings ?? this.boolSettings);
-    if (autoCleanCache != null) updatedBoolSettings['auto_clean_cache'] = autoCleanCache;
-    if (rememberDanmuSource != null) updatedBoolSettings['remember_danmu_source'] = rememberDanmuSource;
-    if (isAutoCheckUpdateEnabled != null) updatedBoolSettings['is_auto_check_update_enabled'] = isAutoCheckUpdateEnabled;
-    if (isPipEnabled != null) updatedBoolSettings['is_pip_enabled'] = isPipEnabled;
-    if (isBackgroundPlaybackEnabled != null) {
-      updatedBoolSettings['is_background_playback_enabled'] =
-          isBackgroundPlaybackEnabled;
-    }
-    if (isCastEnabled != null) updatedBoolSettings['is_cast_enabled'] = isCastEnabled;
-    if (isCarouselEnabled != null) updatedBoolSettings['is_carousel_enabled'] = isCarouselEnabled;
-    if (isHistorySectionHidden != null) updatedBoolSettings['is_history_section_hidden'] = isHistorySectionHidden;
-    if (isEpisodeCountHidden != null) updatedBoolSettings['is_episode_count_hidden'] = isEpisodeCountHidden;
-    if (isRatingHidden != null) updatedBoolSettings['is_rating_hidden'] = isRatingHidden;
-    if (isSubtitleBlendingEnabled != null) updatedBoolSettings['is_subtitle_blending_enabled'] = isSubtitleBlendingEnabled;
-    if (isEmbeddedFontsEnabled != null) updatedBoolSettings['is_embedded_fonts_enabled'] = isEmbeddedFontsEnabled;
-    if (isPreloadNextEpisodeEnabled != null) updatedBoolSettings['is_preload_next_episode_enabled'] = isPreloadNextEpisodeEnabled;
+    final boolOverrides = <String, bool?>{
+      'auto_clean_cache': autoCleanCache,
+      'remember_danmu_source': rememberDanmuSource,
+      'is_auto_check_update_enabled': isAutoCheckUpdateEnabled,
+      'is_pip_enabled': isPipEnabled,
+      'is_background_playback_enabled': isBackgroundPlaybackEnabled,
+      'is_cast_enabled': isCastEnabled,
+      'is_carousel_enabled': isCarouselEnabled,
+      'is_history_section_hidden': isHistorySectionHidden,
+      'is_episode_count_hidden': isEpisodeCountHidden,
+      'is_rating_hidden': isRatingHidden,
+      'is_subtitle_blending_enabled': isSubtitleBlendingEnabled,
+      'is_embedded_fonts_enabled': isEmbeddedFontsEnabled,
+      'is_preload_next_episode_enabled': isPreloadNextEpisodeEnabled,
+    };
+    boolOverrides.forEach((key, value) {
+      if (value != null) {
+        updatedBoolSettings[key] = value;
+      }
+    });
 
     return SettingsState(
       isLoading: isLoading ?? this.isLoading,

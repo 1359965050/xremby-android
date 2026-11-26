@@ -43,7 +43,9 @@ class ImagePreloadScheduler {
   }
 
   Future<void> _processQueue() async {
-    if (_isPaused || _urlQueue.isEmpty || _activeCount >= _maxConcurrent) return;
+    if (_isPaused || _urlQueue.isEmpty || _activeCount >= _maxConcurrent) {
+      return;
+    }
 
     _activeCount++;
     final url = _urlQueue.removeAt(0);

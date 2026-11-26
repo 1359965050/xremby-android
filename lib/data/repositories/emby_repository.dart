@@ -624,8 +624,12 @@ class EmbyRepository {
     }
     final sorted = uniqueItems.values.toList();
     sorted.sort((a, b) {
-      if (a.serverId == activeServerId && b.serverId != activeServerId) return -1;
-      if (a.serverId != activeServerId && b.serverId == activeServerId) return 1;
+      if (a.serverId == activeServerId && b.serverId != activeServerId) {
+        return -1;
+      }
+      if (a.serverId != activeServerId && b.serverId == activeServerId) {
+        return 1;
+      }
       return a.name.compareTo(b.name);
     });
     return sorted;

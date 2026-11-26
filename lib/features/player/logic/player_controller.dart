@@ -1706,7 +1706,9 @@ class PlayerController extends ChangeNotifier {
   void _startLoadingWatchdog(int generation) {
     _loadingWatchdogTimer?.cancel();
     _loadingWatchdogTimer = Timer(const Duration(seconds: 20), () {
-      if (_isDisposed || generation != _loadGeneration || _currentItem == null) return;
+      if (_isDisposed || generation != _loadGeneration || _currentItem == null) {
+        return;
+      }
       final bool isStillStuckLoading =
           _status == PlayerStatus.loading ||
           (_status == PlayerStatus.buffering && !_hasStartedPlaying);

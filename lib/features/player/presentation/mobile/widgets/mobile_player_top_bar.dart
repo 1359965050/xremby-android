@@ -103,7 +103,9 @@ class MobilePlayerTopBar extends StatelessWidget {
       onPressed: onTap,
       child: Icon(icon, color: Colors.white, size: 24),
     );
-    if (link != null) return CompositedTransformTarget(link: link, child: widget);
+    if (link != null) {
+      return CompositedTransformTarget(link: link, child: widget);
+    }
     return widget;
   }
 
@@ -126,7 +128,9 @@ class MobilePlayerTopBar extends StatelessWidget {
         ),
       ),
     );
-    if (link != null) return CompositedTransformTarget(link: link, child: widget);
+    if (link != null) {
+      return CompositedTransformTarget(link: link, child: widget);
+    }
     return widget;
   }
 }

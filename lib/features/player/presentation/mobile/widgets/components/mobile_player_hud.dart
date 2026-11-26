@@ -116,7 +116,9 @@ class MobilePlayerHud extends StatelessWidget {
     final hh = d.inHours;
     final mm = d.inMinutes.remainder(60);
     final ss = d.inSeconds.remainder(60);
-    if (hh > 0) return '$hh:${mm.toString().padLeft(2, '0')}:${ss.toString().padLeft(2, '0')}';
+    if (hh > 0) {
+      return '$hh:${mm.toString().padLeft(2, '0')}:${ss.toString().padLeft(2, '0')}';
+    }
     return '${mm.toString().padLeft(2, '0')}:${ss.toString().padLeft(2, '0')}';
   }
 }

@@ -285,7 +285,9 @@ class _MobilePlayerBottomBarState extends State<MobilePlayerBottomBar> {
         ],
       ),
     );
-    if (link != null) return CompositedTransformTarget(link: link, child: widget);
+    if (link != null) {
+      return CompositedTransformTarget(link: link, child: widget);
+    }
     return widget;
   }
 }
